@@ -1,0 +1,108 @@
+
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style-type: none;
+  border: none;
+  outline: none;
+}
+
+body {
+  font-family: sans-serif;
+  color: white;
+}
+
+.section {
+  width: 100%;
+  height: 200dvb;
+  background: linear-gradient(180deg, #000000 40%, #065200 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === INICIO DEL CÓDIGO === */
+
+.navegacion {
+  width: 90%;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.1);
+  opacity: .9;
+  position: sticky;
+  top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+.contenedorLogo img {
+  border-radius: 50%;
+  width: 40px;
+  margin-left: 20px;
+}
+
+.contenedorIcono img {
+  margin-right: 20px;
+}
+
+.tituloPrincipal {
+  margin-top: 50px;
+  font-size: 40px;
+  text-align: center;
+  width: 60%;
+}
+
+.parrafo {
+  text-align: center;
+  width: 70%;
+  color: rgb(202, 202, 202);
+  margin-top: 20px;
+  line-height: 25px;
+}
+
+.cartilla {
+  border: 1px solid green;
+  width: 95%;
+  height: 70dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 1.5rem;
+  background-color: rgb(9, 8, 20);
+  margin-top: 40px;
+}
+
+.cartilla figure {
+  width: 50%;
+}
+
+.cartilla figure img {
+  width: 100%;
+}
+
+.cartilla h3 {
+  font-size: 30px;
+  text-align: center;
+  width: 80%;
+}
+
+.parrafoCartilla {
+  color: rgb(173, 173, 173);
+  text-align: center;
+  width: 80%;
+  font-weight: bold;
+  line-height: 25px;
+}
